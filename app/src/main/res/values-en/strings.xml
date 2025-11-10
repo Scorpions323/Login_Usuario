@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Login</string>
+    <string name="txtBienvenido">Welcome</string>
+    <string name="txtUsuario">User</string>
+    <string name="btnVolver">Go Back</string>
+    <string name="btnGuardar">Save</string>
+    <string name="txtContraseña">Password</string>
+</resources>

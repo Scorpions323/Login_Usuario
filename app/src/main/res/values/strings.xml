@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Login</string>
+    <string name="txtBienvenido">Bienvenido</string>
+    <string name="txtUsuario">Usuario</string>
+    <string name="btnVolver">Volver</string>
+    <string name="btnGuardar">Guardar</string>
+    <string name="txtContraseña">Contraseña</string>
+</resources>
